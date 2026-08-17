@@ -1,0 +1,165 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #000;
+        }
+
+        .container {
+            width: 100%;
+            min-height: 100vh;
+            background: #4169e1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .form-box {
+            width: 210px;
+            background: white;
+            padding: 16px 14px;
+            border-radius: 6px;
+        }
+
+        .form-box h2 {
+            text-align: center;
+            font-size: 14px;
+            margin-bottom: 18px;
+            color: #111;
+        }
+
+        .input-box {
+            position: relative;
+            margin-bottom: 9px;
+        }
+
+        .input-box input {
+            width: 100%;
+            height: 25px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            padding: 0 8px;
+            font-size: 8px;
+            outline: none;
+        }
+
+        .input-box input:focus {
+            border-color: #147dcc;
+        }
+
+        .password-icon {
+            position: absolute;
+            right: 7px;
+            top: 7px;
+            font-size: 9px;
+            color: #777;
+        }
+
+        .forgot {
+            display: block;
+            text-align: right;
+            font-size: 7px;
+            color: #147dcc;
+            text-decoration: none;
+            margin-top: -3px;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            width: 100%;
+            height: 25px;
+            border: none;
+            border-radius: 3px;
+            background: #087dcc;
+            color: white;
+            font-size: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #066db3;
+        }
+
+        .account-text {
+            text-align: center;
+            font-size: 7px;
+            color: #555;
+            margin: 8px 0;
+        }
+
+        .account-text a {
+            color: #087dcc;
+            text-decoration: none;
+        }
+
+        .or {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            margin: 10px 0;
+            color: #999;
+            font-size: 7px;
+        }
+
+        .or::before,
+        .or::after {
+            content: "";
+            height: 1px;
+            background: #ddd;
+            flex: 1;
+        }
+
+        .social-btn {
+            width: 100%;
+            height: 25px;
+            border-radius: 3px;
+            font-size: 8px;
+            cursor: pointer;
+            margin-bottom: 8px;
+        }
+
+        .facebook {
+            border: none;
+            background: #4267a9;
+            color: white;
+        }
+
+        .google {
+            border: 1px solid #ddd;
+            background: white;
+            color: #777;
+        }
+
+        .facebook span {
+            float: left;
+            margin-left: 8px;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        .google span {
+            float: left;
+            margin-left: 8px;
+            color: #4285f4;
+            font-weight: bold;
+            font-size: 11px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .form-box {
+                width: 280px;
+            }
+        }
